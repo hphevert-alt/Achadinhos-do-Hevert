@@ -1,0 +1,6 @@
+{
+  "name": "Achadinhos do Hevert",
+  "description": "Vitrine de ofertas e achadinhos afiliados da Shopee selecionados por Hevert Pereira (@hevert_pereira).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,30 @@
-<div align="center">
+# Achadinhos do Hevert
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Vitrine de ofertas afiliadas da Shopee criada por **Hevert Pereira** ([@hevert_pereira](https://www.instagram.com/hevert_pereira) • [Legião Oficial](https://youtube.com/@legiaooficial_hevert)).
 
-  <h1>Built with AI Studio</h2>
+## Estrutura estática (100% HTML, CSS e JS puro)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- `index.html` — Estrutura da página, SEO e Open Graph em português.
+- `styles.css` — Visual mobile-first com fonte Poppins e laranja Shopee (`#EE4D2D`).
+- `app.js` — Lista de produtos (`PRODUTOS`), busca em tempo real, compartilhamento e botão flutuante no celular.
+- `favicon.svg` — Ícone da vitrine.
+- `.github/workflows/deploy-pages.yml` — Publicação automática no GitHub Pages ao enviar alterações para a branch `main`.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Como adicionar ou editar um produto
 
-</div>
+Abra o arquivo `app.js`, localize o array `PRODUTOS` no topo do arquivo e adicione um novo objeto:
+
+```js
+{
+  nome: "Nome do Produto",
+  beneficios: [
+    "Benefício curto 1",
+    "Benefício curto 2",
+    "Benefício curto 3",
+  ],
+  foto: "https://url-da-foto-real-na-shopee.jpg", // ou "" para usar ícone visual
+  link: "https://s.shopee.com.br/SEU_LINK",
+  icone: "vitrine", // luminaria, caixa-som, pc-gamer, air-fryer, treino ou vitrine
+  destaqueVitrine: false,
+}
+```
